@@ -1,0 +1,11 @@
+EBENEZER SHOP — START HERE
+
+1. Read README.md.
+2. Create a NEW Supabase project.
+3. Run sql/schema.sql in Supabase SQL Editor.
+4. Invite administrators and add their auth user IDs to public.admin_profiles (SQL example in README.md).
+5. Copy config.example.js to config.js and fill in Supabase URL + public anon/publishable key.
+6. Run: npm install
+7. Run: npm run dev
+
+This is a starter project, not yet deployed or connected to Safaricom Daraja.

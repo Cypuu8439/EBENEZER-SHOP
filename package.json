@@ -1,9 +1,1 @@
-{
-  "name": "ebenezer-shop-admin",
-  "private": true,
-  "version": "1.0.0",
-  "type": "module",
-  "scripts": {"dev": "vite --host 0.0.0.0", "build": "vite build", "preview": "vite preview --host 0.0.0.0"},
-  "dependencies": {"@supabase/supabase-js": "^2.49.1", "vite": "^6.1.0"},
-  "devDependencies": {}
-}
+{"dependencies":{"bcryptjs":"^2.4.3","better-sqlite3":"^11.10.0","express":"^4.19.2"},"description":"EBENEZER SHOP internal management system (POS, stock, credit, milk suppliers, reports)","engines":{"node":">=18"},"main":"server.js","name":"ebenezer-shop","private":true,"scripts":{"start":"node server.js","test":"node tests/run-tests.js"},"type":"commonjs","version":"1.0.0"}
